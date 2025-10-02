@@ -1,0 +1,75 @@
+eval_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    R2unWyMl778=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    A1MIjY5FVMA=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    SFZfXzLF8D8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    pYC2Djx5iEE=
+  MASE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    AAAAAAAA+P8=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    A7LOvFFbAUA=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    1AyPpqX8Y0A=
+feature_importance: null
+model_config:
+  seasonal_period: 24
+model_name: Naive_seasonal
+n_eval_samples: 35000
+n_features: 3
+n_train_samples: 100000
+train_metrics:
+  Bias: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    UI2XbhKDUDw=
+  Bias_Percentage: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    0SYP6NtVuTw=
+  MAE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    lhZWAAeI1z8=
+  MAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    qkl+MXOppkE=
+  RMSE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    oiqll2Ig5D8=
+  sMAPE: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    aPyaxDA5RUA=
+training_time_seconds: 6.171616

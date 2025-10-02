@@ -1,0 +1,7 @@
+best_params:
+  regressor__max_depth: null
+  regressor__min_samples_split: 10
+val_metrics:
+  MAE: 0.2529919110220942
+  R2: 0.8205958605303176
+  RMSE: 0.8096771516979293

@@ -1,0 +1,9 @@
+best_params:
+  regressor__learning_rate: 0.1
+  regressor__max_depth: 7
+  regressor__n_estimators: 200
+  regressor__subsample: 0.8
+val_metrics:
+  MAE: 0.24217650294303894
+  R2: 0.7820597887039185
+  RMSE: 0.8924098617919305

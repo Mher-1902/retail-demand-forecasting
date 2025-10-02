@@ -1,0 +1,15 @@
+.venv
+data
+# Python cache & venv
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data & models
+data/
+models/trained/*.joblib
+models/trained/*.pkl
+

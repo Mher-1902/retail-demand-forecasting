@@ -1,0 +1,6 @@
+best_params:
+  regressor__alpha: 0.01
+val_metrics:
+  MAE: 0.2871153950691223
+  R2: 0.9216991662979126
+  RMSE: 0.5349077914893761
